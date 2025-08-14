@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/spfx-serve.schema.json",
+  "port": 4321,
+  "https": true,
+  "serveConfigurations": {
+    "default": {
+      "pageUrl": "https://mngenvmcap383095.sharepoint.com/SitePages/Home.aspx",
+      "customActions": {
+        "db2a3711-064d-4082-b467-4a499b319c6d": {
+          "location": "ClientSideExtension.ApplicationCustomizer",
+          "properties": {
+            "siteHostName": "mngenvmcap383095.sharepoint.com",
+            "sitePath": "/",
+            "listId": "00000000-0000-0000-0000-000000000000",
+            "maxItems": 5,
+            "maxGroups": 5
+          }
+        }
+      }
+    },
+    "spfxAppCustomizer": {
+      "pageUrl": "https://mngenvmcap383095.sharepoint.com/SitePages/Home.aspx",
+      "customActions": {
+        "db2a3711-064d-4082-b467-4a499b319c6d": {
+          "location": "ClientSideExtension.ApplicationCustomizer",
+          "properties": {
+            "siteHostName": "mngenvmcap383095.sharepoint.com",
+            "sitePath": "/",
+            "listId": "00000000-0000-0000-0000-000000000000",
+            "maxItems": 5,
+            "maxGroups": 5
+          }
+        }
+      }
+    }
+  }
+}

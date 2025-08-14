@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.18.0",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "spfx-custom-header",
+    "libraryId": "fc029409-4db5-4189-9382-f63cf7bc45da",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "spfx-custom-header",
+    "solutionShortDescription": "spfx-custom-header description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "extension",
+    "extensionType": "ApplicationCustomizer"
+  }
+}

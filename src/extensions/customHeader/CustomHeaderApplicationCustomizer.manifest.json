@@ -1,0 +1,10 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-extension-manifest.schema.json",
+  "id": "db2a3711-064d-4082-b467-4a499b319c6d",
+  "alias": "CustomHeaderApplicationCustomizer",
+  "componentType": "Extension",
+  "extensionType": "ApplicationCustomizer",
+  "version": "1.0.0",
+  "manifestVersion": 2,
+  "requiresCustomScript": false
+}
